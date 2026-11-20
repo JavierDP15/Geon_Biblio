@@ -143,7 +143,7 @@
       <span class="nombre">Sahannagrupta</span>
     </div>
 
-    <div class="constelacion akraemundis arriab" (click)="akraemundis()">
+    <div class="constelacion akraemundis arriba" (click)="akraemundis()">
       <img class="estrellas" src="assets/img/constelaciones/akraemundis/akraemundis_estrellas.webp" />
       <img *ngIf="mostrarAkraemundis" class="icono" src="assets/img/constelaciones/akraemundis/akraemundis_icono.webp" />
       <svg class="lineas" viewBox="0 0 100 100" preserveAspectRatio="xMidyMid meet">
@@ -155,6 +155,35 @@
       </svg>
       <img *ngIf="mostrarAkraemundis" (click)="irA('akraemundis')" class="completa" src="assets/img/constelaciones/akraemundis/akraemundis_constelacion.webp" />
       <span class="nombre">Akraemundis</span>
+    </div>
+
+    <div class="constelacion lekto abajo" (click)="lekto()">
+      <img class="estrellas" src="assets/img/constelaciones/lekto/lekto_estrellas.webp" />
+      <img *ngIf="mostrarLekto" class="icono" src="assets/img/constelaciones/lekto/lekto_icono.webp" />
+      <svg class="lineas" viewBox="0 0 100 100" preserveAspectRatio="xMidyMid meet">
+        <line *ngIf="pasoLekto >= 1 && !ocultarSVGLekto" x1="17%" y1="91%" x2="40%" y2="61.5%" class="trazo1Le" />
+        <line *ngIf="pasoLekto >= 2 && !ocultarSVGLekto" x1="40%" y1="61.5%" x2="42.1%" y2="25%" class="trazo2Le" />
+        <line *ngIf="pasoLekto >= 3 && !ocultarSVGLekto" x1="41.7%" y1="24%" x2="62.5%" y2="62.5%" class="trazo3Le" />
+        <line *ngIf="pasoLekto >= 4 && !ocultarSVGLekto" x1="61.2%" y1="62.5%" x2="86%" y2="27%" class="trazo4Le" />
+        <line *ngIf="pasoLekto >= 5 && !ocultarSVGLekto" x1="86%" y1="29.5%" x2="63%" y2="9%" class="trazo5Le" />
+        <line *ngIf="pasoLekto >= 6 && !ocultarSVGLekto" x1="61.6%" y1="9%" x2="66%" y2="34%" class="trazo6Le" />
+      </svg>
+      <img *ngIf="mostrarLekto" (click)="irA('lekto')" class="completa" src="assets/img/constelaciones/lekto/lekto_constelacion.webp" />
+      <span class="nombre">Lekto</span>
+    </div>
+
+    <div class="constelacion kazna arriba" (click)="kazna()">
+      <img class="estrellas" src="assets/img/constelaciones/kazna/kazna_estrellas.webp" />
+      <img *ngIf="mostrarKazna" class="icono" src="assets/img/constelaciones/kazna/kazna_icono.webp" />
+      <svg class="lineas" viewBox="0 0 100 100" preserveAspectRatio="xMidyMid meet">
+        <line *ngIf="pasoKazna >= 1 && !ocultarSVGKazna" x1="55.2%" y1="7.6%" x2="17%" y2="54.9%" class="trazo1Ka" />
+        <line *ngIf="pasoKazna >= 2 && !ocultarSVGKazna" x1="17%" y1="54.5%" x2="49%" y2="88.2%" class="trazo2Ka" />
+        <line *ngIf="pasoKazna >= 3 && !ocultarSVGKazna" x1="49%" y1="88.2%" x2="83%" y2="62.5%" class="trazo3Ka" />
+        <line *ngIf="pasoKazna >= 4 && !ocultarSVGKazna" x1="83%" y1="62.5%" x2="70.5%" y2="18.7%" class="trazo4Ka" />
+        <line *ngIf="pasoKazna >= 5 && !ocultarSVGKazna" x1="70.5%" y1="19.1%" x2="49%" y2="44.9%" class="trazo5Ka" />
+      </svg>
+      <img *ngIf="mostrarKazna" (click)="irA('kazna')" class="completa" src="assets/img/constelaciones/kazna/kazna_constelacion.webp" />
+      <span class="nombre">Kazna</span>
     </div>
   </div>
   

@@ -21,7 +21,9 @@ export class MusicaComponent  implements OnInit {
     }
 
   cambiarMusica() {
+    console.log("Música cambiada");
     const pista = this.musicaService.getPistaActual();
+    console.log(pista);
     if (!pista) return;
 
     this.musicaService.cambiarSilenciado();

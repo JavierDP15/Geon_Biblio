@@ -1,0 +1,33 @@
+<ion-content [fullscreen]="true">
+  <video
+    #video
+    [src]="'assets/videos/video_baluartes.mp4'"
+    preload="auto"
+    playsinline
+    muted
+    (ended)="mostrarEntrar()"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+  </video>
+
+  <img
+    class="explorar"
+    src="assets/img/boton_baluarte.webp"
+    alt="Mostrar baluarte"
+    [class.ocultar]="ocultarExplorar"
+    (click)="explorar()"
+  />
+
+  <img
+    class="entrar"
+    src="assets/img/boton_entrar_baluarte.webp"
+    alt="Mostrar baluarte"
+    [class.mostrar]="botonEntrar"
+    (click)="entrar()"
+  />
+</ion-content>
+
+<div class="opciones aparecer">
+    <app-atras [pagina]="'archivo'"></app-atras>
+    <app-musica></app-musica>
+    <app-ayuda [pagina]="'baluartes'"></app-ayuda>
+</div>

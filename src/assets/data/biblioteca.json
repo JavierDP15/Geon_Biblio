@@ -28,7 +28,7 @@
   {
     "id": "solis",
     "nombre": "Solis",
-    "url": "geografia/saprashibaya/lugares",
+    "url": "geografia/saprashibaya/solis",
     "categoria": "lugar",
     "descripcion": "El Solis es el desierto de arenas blancas que alberga la capital de Saprashibaya, Valora. Pese a que existen calzadas principales hasta ciertos puntos del desierto y rutas abiertas generalmente transitadas por las caravanas, gran parte de su orografía está despoblada. Cuatro grandes oasis y diez ciudades de especial renombre se despliegan hacia el oeste, sur y este desde la capital. Colinda, entre otras, con las tierras de Radaeron, con el mar de Ventur, con Tel Abadir y con Daicon.",
     "otrosDatos": {
@@ -36,6 +36,19 @@
       "bioma": "",
       "subtitulo": "",
       "imagen": "assets/img/lugares/saprashibaya/desierto_solis.webp"
+    }
+  },
+  {
+    "id": "valora",
+    "nombre": "Valora",
+    "url": "geografia/saprashibaya/solis/valora",
+    "categoria": "lugar-interes",
+    "descripcion": "“La ciudad de los mil palacios”. La joya del desierto.\n\nValora es la capital de Saprashibaya, la más grande de las urbes de los tres desiertos y sede central de la maquinaria política, administrativa y mágica del imperio. En su seno se alza el Rupaidán, el palacio imperial.\n\nValora es considerada símbolo de buen augurio y fortuna, ya que durante toda su historia, ha conseguido sobrevivir a múltiples calamidades, guerras y aun prosperar en medio de la vicisitud. Hoy es hogar de alrededor de ciento cincuenta mil almas, una cantidad que pocas ciudades de su tiempo pueden igualar.\n\n\n\n<b><u>Emplazamiento y climatología</u></b>\n\nValora tiene la suerte de abastecerse de la cercanía de dos ríos, el Yaín, de crecidas regulares, que alimenta los cultivos estacionales, y el Siwa, que discurre por sus lindes. A pocos kilómetros, además, se encuentra el nacimiento subterráneo del río Ocatán, capaz de proveer el asentamiento de la Corte de los Misterios Shapri.\n\nLa temperatura oscila en un gradiente climático entre los 35 y los 15 °C, atemperada por las corrientes marinas.\n\n\n\n<b><u>Recursos</u></b>\n\nEl cultivo principal es el trigo y la cebada, y una menor producción de centeno. También se cultivan legumbres y hortalizas en menor escala, y los huertos y jardines proveen especies frutales entre las que se incluye el naranjo, el limonero, granados u olivos. Las palmeras datileras se encuentran en zonas externas, asociadas a núcleos poblacionales de extrarradio. Valora y sus cercanías se vanaglorian de poseer, no en vano, complejos y actualizados sistemas de riego y silos de almacenaje capaces de proveer a la capital en tiempos de sequía, crisis o calamidad.\n\nLa pesca es otro de los grandes recursos de la urbe. Al encontrarse situada en contacto directo con el Mar de Ventur, sus aguas territoriales proveen de un número sostenido de especies marinas. Valora sostiene tratados de proximidad de recursos con Ankit, así como mercados de cercanía en las islas de convergencia.\n\nEn cuanto a sus yacimientos, Valora cuenta con las Canteras de Ursha de piedra caliza, y arenisca de las Canteras de Baidón. Tras la anexión del reino de Urbaz, Valora absorbió por completo su riqueza mineral, conectando el comercio del cobre y el estaño directamente con la capital. Las canteras de oro y plata de Nerit quedaron también bajo su dominio después de la toma del reino independiente.\n\nLa madera, por su parte, proviene de los bosques de Nerit y del comercio con la vecina Radaeron, siendo, en general, un recurso escaso en Saprashibaya.\n\n\n\n<b><u>Importaciones</u></b>\n\nLa aristocracia de Valora, tanto biradni como sohtra, sin olvidar las necesidades de la propia corte imperial, demandan una inmensa cantidad de bienes suntuarios y de naturaleza mágica. Esto ha alimentado el comercio a gran escala de esferas de psilum, de canela de Nerit, incienso y mirra de Abysia, miel de Radaeron, textiles, tintes, ungüentos y lacas de Segisdra Nautakis, entre otros.\n\n\n\n<b><u>Moneda</u></b>\n\nLa moneda oficial del Imperio es el sar o sartapa, y se acuña en oro, plata, bronce y cobre con aleación. Las cecas oficiales se encuentran en Valora, en Segidonia y en Labaroo. En el resto del imperio, y especialmente entre tribus o poblaciones menores, se prefiere el trueque o el uso de monedas locales menores, algunas de las cuales pueden cambiarse por sartapas en la Casa de la Moneda de Valora. El cambio y valor del dinero en curso se establece por la Consejería de la Moneda.\n\n<b>Distribución de Metales por Denominación<b>",
+    "otrosDatos": {
+      "padre": "solis",
+      "bioma": "",
+      "subtitulo": "",
+      "imagen": ""
     }
   },
   {
@@ -196,6 +209,19 @@
       "bioma": [],
       "subtitulo": "Nulla non urna mollis, placerat eros consequat, fermentum mi.",
       "imagen": "assets/img/geones/bardan.webp"
+    }
+  },
+  {
+    "id": "kazna",
+    "nombre": "Kazna",
+    "url": "entrada-geon/kazna",
+    "categoria": "geon",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac ipsum ac tellus ultricies varius. Nulla sed libero interdum, pellentesque augue ut, pulvinar risus. Nunc tristique, justo eget lacinia feugiat, metus massa lacinia enim, non consectetur nisl nisi nec lacus. Pellentesque commodo dictum volutpat. Proin tristique justo eu arcu malesuada, et convallis mi aliquet. Cras fermentum rhoncus diam id interdum. Fusce lacinia at ligula et molestie. Quisque quis diam vel metus congue tristique. Cras tristique nisl sollicitudin aliquam ornare. Phasellus ullamcorper finibus tellus nec interdum. Nam suscipit sagittis ornare. Nulla non urna mollis, placerat eros consequat, fermentum mi. Nam suscipit orci urna.",
+    "otrosDatos": {
+      "padre": "",
+      "bioma": [],
+      "subtitulo": "Nulla non urna mollis, placerat eros consequat, fermentum mi.",
+      "imagen": "assets/img/geones/kazna.webp"
     }
   },
   {

@@ -86,6 +86,16 @@ export class ConstelacionesPage implements OnInit {
   ocultarSVGAkraemundis = true;
   private lineasAkraemundis = 5;
 
+  mostrarLekto = false;
+  pasoLekto = 0;
+  ocultarSVGLekto = true;
+  private lineasLekto = 6;
+
+  mostrarKazna = false;
+  pasoKazna = 0;
+  ocultarSVGKazna = true;
+  private lineasKazna = 5;
+
   constructor(
       private geonesService: GeonesService
     , private musicaService: MusicaService
@@ -96,17 +106,19 @@ export class ConstelacionesPage implements OnInit {
 
   ionViewWillEnter() {
     this.musicaService.play('caves-of-dawn');
-    this.geonesService.resetDescubierto('abacu');
-    this.geonesService.resetDescubierto('virnut');
-    this.geonesService.resetDescubierto('caal');
-    this.geonesService.resetDescubierto('dyshiba');
-    this.geonesService.resetDescubierto('upsilon');
-    this.geonesService.resetDescubierto('abadon');
-    this.geonesService.resetDescubierto('anima');
-    this.geonesService.resetDescubierto('bardan');
-    this.geonesService.resetDescubierto('mahra');
-    this.geonesService.resetDescubierto('shannagrupta');
-    this.geonesService.resetDescubierto('akraemundis');
+    // this.geonesService.resetDescubierto('abacu');
+    // this.geonesService.resetDescubierto('virnut');
+    // this.geonesService.resetDescubierto('caal');
+    // this.geonesService.resetDescubierto('dyshiba');
+    // this.geonesService.resetDescubierto('upsilon');
+    // this.geonesService.resetDescubierto('abadon');
+    // this.geonesService.resetDescubierto('anima');
+    // this.geonesService.resetDescubierto('bardan');
+    // this.geonesService.resetDescubierto('mahra');
+    // this.geonesService.resetDescubierto('shannagrupta');
+    // this.geonesService.resetDescubierto('akraemundis');
+    // this.geonesService.resetDescubierto('lekto');
+    // this.geonesService.resetDescubierto('kazna');
 
     if (this.geonesService.getDescubierto('abacu')) {
       this.mostrarAbacu = true;
@@ -161,6 +173,16 @@ export class ConstelacionesPage implements OnInit {
     if (this.geonesService.getDescubierto('akraemundis')) {
       this.mostrarAkraemundis = true;
       this.ocultarSVGAkraemundis = true;
+    }
+
+    if (this.geonesService.getDescubierto('lekto')) {
+      this.mostrarLekto = true;
+      this.ocultarSVGLekto = true;
+    }
+    
+    if (this.geonesService.getDescubierto('kazna')) {
+      this.mostrarKazna = true;
+      this.ocultarSVGKazna = true;
     }
   }
 
@@ -374,6 +396,45 @@ export class ConstelacionesPage implements OnInit {
         this.geonesService.setDescubierto('akraemundis', true);
         this.isAnimating = false;
       }, 500 * this.lineasAkraemundis);
+    }
+  }
+
+  lekto() {
+    if (this.isAnimating) return;
+    
+    if (!this.mostrarLekto) {
+      this.isAnimating = true;
+      this.ocultarSVGLekto = !this.ocultarSVGLekto;
+      for (let i = 0; i < this.lineasLekto; i++) {
+        setTimeout(() => {
+          this.pasoLekto++;
+        }, i * 500);
+      }
+      setTimeout(() => {
+        this.mostrarLekto = !this.mostrarLekto
+        this.geonesService.setDescubierto('lekto', true);
+        this.isAnimating = false;
+      }, 500 * this.lineasLekto);
+    }
+  }
+
+  kazna() {
+    if (this.isAnimating) return;
+    
+    if (!this.mostrarKazna) {
+      this.isAnimating = true;
+      this.ocultarSVGKazna = !this.ocultarSVGKazna;
+      for (let i = 0; i < this.lineasKazna; i++) {
+        setTimeout(() => {
+          this.pasoKazna++;
+        }, i * 500);
+      }
+      setTimeout(() => {
+        this.mostrarKazna = !this.mostrarKazna
+        this.geonesService.setDescubierto('kazna', true);
+        this.geonesService.getDescubierto('kazna');
+        this.isAnimating = false;
+      }, 500 * this.lineasKazna);
     }
   }
 }

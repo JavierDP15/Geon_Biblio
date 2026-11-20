@@ -219,6 +219,38 @@ ion-content {
                 animation: dibujar 1.2s linear forwards;
             }
 
+            ////////////////////////////////////////// Lekto
+
+            .trazo1Le, .trazo5Le {
+                animation: dibujar 1.4s linear forwards;
+            }
+
+            .trazo2Le, .trazo4Le, .trazo6Le {
+                animation: dibujar 1.3s linear forwards;
+            }
+
+            .trazo3Le {
+                animation: dibujar 1.2s linear forwards;
+            }
+
+            ////////////////////////////////////////// Kazna
+
+            .trazo1Ka {
+                animation: dibujar 0.8s linear forwards;
+            }
+
+            .trazo2Ka, .trazo4Ka {
+                animation: dibujar 1.1s linear forwards;
+            }
+
+            .trazo3Ka {
+                animation: dibujar 1.2s linear forwards;
+            }
+
+            .trazo5Ka {
+                animation: dibujar 1s linear forwards;
+            }
+
             @keyframes dibujar {
                 to {
                     stroke-dashoffset: 0;

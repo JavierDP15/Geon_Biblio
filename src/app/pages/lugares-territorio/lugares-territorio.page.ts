@@ -40,7 +40,7 @@ export class LugaresTerritorioPage implements OnInit {
   ) { }
 
   async ngOnInit() {
-    const datos = await this.bibliotecaService.getPorCategoria('lugat');
+    const datos = await this.bibliotecaService.getPorCategoria('lugar');
     this.territorio = this.route.snapshot.paramMap.get('territorio') || '';
     this.entrada = await this.bibliotecaService.getPorId(this.territorio) ?? null;
     this.lista = await this.bibliotecaService.getPorPadre(this.territorio) || [];

@@ -18,6 +18,7 @@ ion-content {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: flex-start;
     gap: 4vh;
 
     // z-index: 2;
@@ -47,12 +48,26 @@ ion-content {
         z-index: 2;
     }
 
-    .texto {
-        color: black;
+    .descripcion {
+        display: flex;
+        justify-content: center;
+
         width: 85%;
-        text-align: center;
-        line-height: 1.4rem;
+        height: auto;
+        flex-shrink: 0;
+        padding: 3% 0;
+
+        background-color: rgba(235, 229, 199, 0.50) !important;
+        border-radius: 5px;
+        box-shadow: 0 4px 10px black;
 
         z-index: 2;
+
+        .texto {
+            color: black;
+            width: 95%;
+            text-align: center;
+            line-height: 1.4rem;
+        }
     }
 }

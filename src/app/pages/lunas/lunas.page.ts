@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, ElementRef, OnInit, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular/standalone';
@@ -26,6 +26,7 @@ import { Router } from '@angular/router';
   ]
 })
 export class LunasPage implements OnInit {
+  @ViewChild('videoLunas') video!: ElementRef<HTMLVideoElement>;
 
   constructor(
     private musicaService: MusicaService
@@ -34,6 +35,14 @@ export class LunasPage implements OnInit {
 
   ngOnInit() {
   }
+
+  // comprobarVideo(video: HTMLVideoElement) {
+  //   if (!this.musicaService.getSilenciado()) {
+  //     return
+  //   } else {
+  //     video.muted = true;
+  //   }
+  // }
 
   irA(luna: String) {
     this.router.navigate(['/lunas', luna]);

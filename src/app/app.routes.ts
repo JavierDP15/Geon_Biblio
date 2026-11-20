@@ -97,7 +97,13 @@ export const routes: Routes = [
   {
     path: 'ferhel/biomas',
     loadComponent: () => import('./pages/biomas/biomas.page').then( m => m.BiomasPage)
-  },
+  },  {
+    path: 'baluartes',
+    loadComponent: () => import('./pages/baluartes/baluartes.page').then( m => m.BaluartesPage)
+  }
+
+
+
 
 
 

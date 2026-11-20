@@ -11,10 +11,9 @@
       [src]="'assets/img/lunas/' + luna + '.webp'"
       [alt]="entrada.nombre"  
     >
-    <div 
-      class="caja-texto">
+    <div class="caja-texto">
+      <div class="texto no-scrollbar">{{ entrada.descripcion }}</div>
     </div>
-    <div class="texto no-scrollbar">{{ entrada.descripcion }}</div>
   </div>
 </ion-content>
 
