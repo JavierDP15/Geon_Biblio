@@ -27,7 +27,7 @@
     </div>
     <div class="extras">
       <button class="boton-extra"><span class="texto">Autora</span></button>
-      <button class="boton-extra" (click)="mostrarOpciones()"><span class="texto">Opciones</span></button>
+      <button class="boton-extra" (click)="irA('opciones')"><span class="texto">Opciones</span></button>
       <button class="boton-extra"><span class="texto">Extras</span></button>
       <button class="boton-extra"><span class="texto capitulos">Capítulos Perdidos</span></button>
     </div>
@@ -43,4 +43,4 @@
   />
 </ion-content>
 
-<app-opciones *ngIf="opciones" (cerrar)="cerrarOpciones()"></app-opciones>
+<!-- <app-opciones *ngIf="opciones" (cerrar)="cerrarOpciones()"></app-opciones> -->

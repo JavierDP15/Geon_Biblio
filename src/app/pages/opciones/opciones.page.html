@@ -1,0 +1,35 @@
+<ion-content [fullscreen]="true">
+  <img
+    src="assets/fondos/fondo_opciones.webp"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;"
+  />
+  <div class="panel-opciones">
+    <div class="opcion">
+        <div class="descripcion">
+            <img src="assets/img/opciones/marcador.webp" class="marcador">
+            <div class="texto">Sistema ferhel</div>
+        </div>
+        <div class="boton" (click)="confirmarReinicio('el sistema de ferhel')"><div class="texto-boton">Reiniciar</div></div>
+    </div>
+    <div class="opcion">
+        <div class="descripcion">
+            <img src="assets/img/opciones/marcador.webp" class="marcador">
+            <div class="texto">Tutoriales</div>
+        </div>
+        <div class="boton" (click)="confirmarReinicio('los tutoriales')"><div class="texto-boton">Reiniciar</div></div>
+    </div>
+  </div>
+</ion-content>
+
+<div *ngIf="pidiendoConfirmacion" class="confirmacion">
+  <div class="texto-confirmacion"><div class="texto-conf">¿Desea reiniciar {{ sistemaAReiniciar }}?</div></div>
+  <div class="botones-confirmacion">
+    <div class="boton-confirmacion" (click)="confirmar(true)"><div>Si</div></div>
+    <div class="boton-confirmacion" (click)="confirmar(false)"><div>No</div></div>
+  </div>
+</div>
+
+<div class="opciones">
+  <app-atras [pagina]="'inicio'"></app-atras>
+  <app-musica></app-musica>
+</div>

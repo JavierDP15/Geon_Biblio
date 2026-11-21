@@ -100,6 +100,10 @@ export const routes: Routes = [
   },  {
     path: 'baluartes',
     loadComponent: () => import('./pages/baluartes/baluartes.page').then( m => m.BaluartesPage)
+  },
+  {
+    path: 'opciones',
+    loadComponent: () => import('./pages/opciones/opciones.page').then( m => m.OpcionesPage)
   }
 
 

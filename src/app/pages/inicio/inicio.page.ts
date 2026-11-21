@@ -89,4 +89,8 @@ export class InicioPage implements OnInit {
   cerrarOpciones() {
     this.opciones = false;
   }
+
+  irA(destino: string) {
+    this.router.navigate(['/', destino]);
+  }
 }

@@ -62,7 +62,6 @@ export class FerhelPage implements OnInit {
     this.entrada = await this.bibliotecaService.getPorId('ferhel') ?? null;
     this.musicaService.play('the-white-lion');
     this.mostrarVideo = false;
-    await this.tutorialService.resetTutorial('ferhel');
     await this.recibirTutorial();
   }
   
