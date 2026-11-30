@@ -5,6 +5,8 @@ import { IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular/stan
 import { AtrasComponent } from 'src/app/components/atras/atras.component';
 import { AyudaComponent } from 'src/app/components/ayuda/ayuda.component';
 import { MusicaComponent } from 'src/app/components/musica/musica.component';
+import { Router } from '@angular/router';
+import { MusicaService } from 'src/app/services/musica/musica.service';
 
 @Component({
   selector: 'app-baluartes',
@@ -28,25 +30,39 @@ export class BaluartesPage implements OnInit {
 
   ocultarExplorar = false;
   botonEntrar = false;
+  entrando = false;
 
-  constructor() { }
+  constructor(
+    private router: Router
+    , private musicaService: MusicaService
+  ) { }
 
   ngOnInit() {
+    this.entrando = false;
+    console.log(this.ocultarExplorar, this.botonEntrar, this.entrando);
+  }
+
+  ionViewWillEnter() {
+    this.entrando = false;
+    console.log(this.ocultarExplorar, this.botonEntrar, this.entrando);
   }
 
   explorar() {
     this.ocultarExplorar = true;
     setTimeout(() => {
       this.video.nativeElement.play();
-    }, 1000)
+    }, 1000);
   }
 
   mostrarEntrar() {
-    console.log("Mostrando botón entrar.");
     this.botonEntrar = true;
   }
 
   entrar() {
-
+    this.botonEntrar = false;
+    this.entrando = true;
+    setTimeout(() => {
+      this.router.navigate(['/baluartes/baluartes-menu']);
+    }, 2000);
   }
 }

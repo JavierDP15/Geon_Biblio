@@ -300,7 +300,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "",
+      "padre": "montaña",
       "bioma": ["montaña"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/akros/akros.webp"
@@ -313,7 +313,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/alrios/alrios.webp"
@@ -326,7 +326,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/cauros/cauros.webp"
@@ -339,7 +339,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/crematis/crematis.webp"
@@ -352,7 +352,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent ac ipsum ac tellus ultricies varius. Nulla sed libero interdum, pellentesque augue ut, pulvinar risus. Nunc tristique, justo eget lacinia feugiat, metus massa lacinia enim, non consectetur nisl nisi nec lacus. Pellentesque commodo dictum volutpat. Proin tristique justo eu arcu malesuada, et convallis mi aliquet. Cras fermentum rhoncus diam id interdum. Fusce lacinia at ligula et molestie. Quisque quis diam vel metus congue tristique. Cras tristique nisl sollicitudin aliquam ornare. Phasellus ullamcorper finibus tellus nec interdum. Nam suscipit sagittis ornare. Nulla non urna mollis, placerat eros consequat, fermentum mi. Nam suscipit orci urna.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "montaña",
       "bioma": ["montaña"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/fermiti/fermiti.webp"
@@ -365,7 +365,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/henn/henn.webp"
@@ -378,7 +378,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/jaipur/jaipur.webp"
@@ -391,7 +391,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+      "padre": "montaña",
       "bioma": ["montaña"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/kep/kep.webp"
@@ -404,7 +404,7 @@
     "categoria": "ferhel",
     "descripcion": "",
     "otrosDatos": {
-      "padre": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/modal/modal.webp"
@@ -417,7 +417,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/nyt/nyt.webp"
@@ -430,7 +430,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "montaña",
       "bioma": ["montaña"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/pisdikt/pisdikt.webp"
@@ -443,7 +443,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/rubeidon/rubeidon.webp"
@@ -456,7 +456,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/shavas/shavas.webp"
@@ -469,7 +469,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/typhos/typhos.webp"
@@ -482,7 +482,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/urro/urro.webp"
@@ -495,7 +495,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "desierto",
       "bioma": ["desierto"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/yabei/yabei.webp"
@@ -508,7 +508,7 @@
     "categoria": "ferhel",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
     "otrosDatos": {
-      "padre": "",
+      "padre": "montaña",
       "bioma": ["montaña"],
       "subtitulo": "",
       "imagen": "assets/img/ferhel/zentit/zentit.webp"
@@ -529,6 +529,32 @@
       "bioma": [],
       "subtitulo": "",
       "imagen": "assets/fotos/pj-pagina/abratem_telima.webp"
+    }
+  },
+  {
+    "id": "aison",
+    "nombre": "Aison Monseour",
+    "url": "personaje/aison",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "salon_principal",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/aison.webp"
+    }
+  },
+  {
+    "id": "galea",
+    "nombre": "Galea Ipsit",
+    "url": "personaje/galea",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "salon_principal",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/galea.webp"
     }
   },
   {
@@ -558,6 +584,32 @@
     }
   },
   {
+    "id": "leen",
+    "nombre": "Leen",
+    "url": "personaje/leen",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "astronomia",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/leen.webp"
+    }
+  },
+  {
+    "id": "naya",
+    "nombre": "Naya",
+    "url": "personaje/naya",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "salon_principal",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/naya.webp"
+    }
+  },
+  {
     "id": "bajir",
     "nombre": "Bajir",
     "url": "personaje/bajir",
@@ -571,6 +623,32 @@
     }
   },
   {
+    "id": "oberus",
+    "nombre": "Oberus",
+    "url": "personaje/oberus",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "astronomia",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/oberus.webp"
+    }
+  },
+  {
+    "id": "olesa",
+    "nombre": "Olesa",
+    "url": "personaje/olesa",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "historia_politica",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/olesa.webp"
+    }
+  },
+  {
     "id": "palmira",
     "nombre": "Palmira",
     "url": "personaje/palmira",
@@ -581,6 +659,45 @@
       "bioma": [],
       "subtitulo": "",
       "imagen": "assets/fotos/pj-pagina/palmira.webp"
+    }
+  },
+  {
+    "id": "rasmine",
+    "nombre": "Rasmine",
+    "url": "personaje/rasmine",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "historia_politica",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/rasmine.webp"
+    }
+  },
+  {
+    "id": "sadabar",
+    "nombre": "Sadabar",
+    "url": "personaje/sadabar",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "historia_politica",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/sadabar.webp"
+    }
+  },
+  {
+    "id": "syla",
+    "nombre": "Syla",
+    "url": "personaje/syla",
+    "categoria": "personaje",
+    "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",
+    "otrosDatos": {
+      "padre": "astronomia",
+      "bioma": [],
+      "subtitulo": "",
+      "imagen": "assets/fotos/pj-pagina/syla.webp"
     }
   },
   {
@@ -598,7 +715,7 @@
   },
   {
     "id": "vasu",
-    "nombre": "Princepe Vasu",
+    "nombre": "Príncipe Vasu",
     "url": "personaje/vasu",
     "categoria": "personaje",
     "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus commodo accumsan purus, vel condimentum purus. Pellentesque dictum turpis at pharetra aliquet. Nulla volutpat ullamcorper tincidunt. Donec vitae sem ligula. Cras iaculis aliquam fringilla. Sed pulvinar lacus pellentesque lorem feugiat, a ornare ex ultricies. Quisque feugiat molestie elit, eu ultricies quam ullamcorper eu. Maecenas ultricies nisl quis lacus eleifend lacinia. Donec quis tortor aliquet, pulvinar nibh sed, fermentum elit. Mauris mollis consectetur eros, quis luctus lorem imperdiet vel. Aliquam sodales accumsan lorem nec fermentum. Etiam nec molestie diam. Praesent rutrum ante id massa dapibus tempor. Cras vitae pellentesque sapien. Fusce euismod orci varius odio pellentesque, eu finibus metus scelerisque.",

@@ -97,14 +97,32 @@ export const routes: Routes = [
   {
     path: 'ferhel/biomas',
     loadComponent: () => import('./pages/biomas/biomas.page').then( m => m.BiomasPage)
-  },  {
+  },
+  {
     path: 'baluartes',
     loadComponent: () => import('./pages/baluartes/baluartes.page').then( m => m.BaluartesPage)
   },
   {
     path: 'opciones',
     loadComponent: () => import('./pages/opciones/opciones.page').then( m => m.OpcionesPage)
+  },
+  {
+    path: 'baluartes/baluartes-menu',
+    loadComponent: () => import('./pages/baluartes-menu/baluartes-menu.page').then( m => m.BaluartesMenuPage)
+  },
+  {
+    path: 'baluartes/baluartes-tipo',
+    loadComponent: () => import('./pages/baluartes-tipo/baluartes-tipo.page').then( m => m.BaluartesTipoPage)
+  },
+  {
+    path: 'baluartes/baluartes-artefactos',
+    loadComponent: () => import('./pages/baluartes-artefactos/baluartes-artefactos.page').then( m => m.BaluartesArtefactosPage)
+  },
+  {
+    path: 'baluartes/baluartes-tallistas',
+    loadComponent: () => import('./pages/baluartes-tallistas/baluartes-tallistas.page').then( m => m.BaluartesTallistasPage)
   }
+
 
 
 

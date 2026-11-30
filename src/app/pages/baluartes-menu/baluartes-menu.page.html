@@ -1,0 +1,43 @@
+<ion-content [fullscreen]="true">
+  <video
+    #video
+    [src]="'assets/videos/video_baluartes_menu.mp4'"
+    preload="auto"
+    playsinline
+    muted
+    poster="assets/fondos/fondo_baluarte_menu.webp"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+  </video>
+
+  <svg
+    class="mapa"
+    viewBox="0 0 1920 1080"
+    preserveAspectRatio="xMidYMid slice">
+
+    <polygon
+      [class.videoOn]="entrando"
+      points="437,190,547,322,540,622,418,735,290,600,308,285"
+      (click)="irA('baluartes-tipo')">
+    </polygon>
+
+    <polygon
+      [class.videoOn]="entrando"
+      points="1160,227,1270,322,1277,624,1175,745,1075,630,1075,350"
+      (click)="irA('baluartes-artefactos')">
+    </polygon>
+
+    <polygon
+      [class.videoOn]="entrando"
+      points="1605,178,1713,260,1735,600,1630,733,1525,623,1510,319"
+      (click)="irA('baluartes-tallistas')">
+    </polygon>
+
+  </svg>
+</ion-content>
+
+<div class="opciones aparecer">
+    <app-atras [pagina]="'baluartes'"></app-atras>
+    <app-musica></app-musica>
+    <app-ayuda [pagina]="'baluartes'"></app-ayuda>
+    <app-salir></app-salir>
+</div>

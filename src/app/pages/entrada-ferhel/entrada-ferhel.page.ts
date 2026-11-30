@@ -34,6 +34,7 @@ export class EntradaFerhelPage implements OnInit {
 
   entrada: Entrada | null = null;
   ferhel = '';
+  atras = '';
 
   constructor(
     private musicaService: MusicaService
@@ -44,6 +45,7 @@ export class EntradaFerhelPage implements OnInit {
   async ngOnInit() {
     this.ferhel = this.route.snapshot.paramMap.get('ferhel') || '';
     this.entrada = await this.bibliotecaService.getPorId(this.ferhel) ?? null;
+    this.atras = 'ferhel/lista-ferhel/' + this.entrada?.otrosDatos.padre;
   }
 
   ionViewWillEnter() {

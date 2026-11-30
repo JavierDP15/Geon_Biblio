@@ -101,8 +101,6 @@ export class ObservarFerhelPage implements OnInit {
   }
   
   async ionViewWillEnter() {
-    // this.ferhelService.resetTodos(); // Temporal para pruebas.
-    // this.musicaService.play('the-white-lion');
     const random = Math.floor(Math.random() * this.biomas.length)
     this.bioma = this.biomas[random];
     this.musicaService.reproducirAmbiente(`ambiente_${this.bioma}`);
