@@ -121,7 +121,12 @@ export const routes: Routes = [
   {
     path: 'baluartes/baluartes-tallistas',
     loadComponent: () => import('./pages/baluartes-tallistas/baluartes-tallistas.page').then( m => m.BaluartesTallistasPage)
+  },
+  {
+    path: 'magia/:tipo',
+    loadComponent: () => import('./pages/magia-tipo/magia-tipo.page').then( m => m.MagiaTipoPage)
   }
+
 
 
 

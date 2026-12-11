@@ -1,14 +1,24 @@
 <ion-content [fullscreen]="true">
-  <div class="circle-container">
-    <svg width="170" height="170" viewBox="0 0 170 170">
-      <circle class="draw-circle" cx="60" cy="60" r="50" fill="none" stroke="blue" stroke-width="2" />
-    </svg>
-    <svg width="160" height="160" viewBox="0 0 160 160">
-      <circle class="draw-circle" cx="50%" cy="50%" r="60" fill="none" stroke="red" stroke-width="2" />
-    </svg>
-    <svg width="120" height="120" viewBox="0 0 120 120">
-      <circle class="draw-circle" cx="60" cy="60" r="40" fill="none" stroke="yellow" stroke-width="2" />
-    </svg>
+  <div class="videos">
+    <video
+      #video
+      [src]="'assets/videos/video_magia.mp4'"
+      preload="auto"
+      playsinline
+      autoplay
+      muted
+      poster="assets/fondos/fondo_magia.webp"
+      (loadedmetadata)="comprobarVideo(video)"
+      style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+    </video>
+  </div>
+  <div class="magias">
+    <img *ngIf="mostrarGei" class="icono gei" src="assets/img/magias/gei.webp" (click)="irA('gei')">
+    <img *ngIf="mostrarMentus" class="icono mentus" src="assets/img/magias/mentus.webp" (click)="irA('mentus')">
+    <img *ngIf="mostrarEquilibrium" class="icono equilibrium" src="assets/img/magias/equilibrium.webp" (click)="irA('equilibrium')">
+    <img *ngIf="mostrarAstral" class="icono astral" src="assets/img/magias/astral.webp" (click)="irA('astral')">
+    <img *ngIf="mostrarLunar" class="icono lunar" src="assets/img/magias/lunar.webp" (click)="irA('lunar')">
+    <img *ngIf="mostrarNatural" class="icono natural" src="assets/img/magias/natural.webp" (click)="irA('natural')">
   </div>
 </ion-content>
 

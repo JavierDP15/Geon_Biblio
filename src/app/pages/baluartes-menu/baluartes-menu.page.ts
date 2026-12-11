@@ -33,7 +33,7 @@ export class BaluartesMenuPage implements OnInit {
   entrando = false;
 
   constructor(
-    private musicaServide: MusicaService
+    private musicaService: MusicaService
     , private router: Router
   ) { }
 
@@ -46,7 +46,7 @@ export class BaluartesMenuPage implements OnInit {
   }
 
   irA(destino: string) {
-    console.log('Click en: ', destino);
+    this.musicaService.reproducirSonido('assets/audios/sonido_boton_baluartes.mp3');
     this.entrando = true;
     this.video.nativeElement.play();
     setTimeout(() => {

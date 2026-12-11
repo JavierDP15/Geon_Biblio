@@ -1,0 +1,124 @@
+.cuerpo {
+    position: relative;
+    top: 20%;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    max-height: calc(100vh - 21%);
+
+    overflow-y: auto;
+
+    .imagen {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 25%;
+    }
+
+    .titulo {
+        position: absolute;
+        top: 25%;
+        left: 50%;
+        transform: translateX(-50%);
+
+        font-size: xx-large;
+        color: white;
+        text-shadow: 2px 1px 0px black;
+        font-family: Fantaisie;
+    }
+
+    .subtitulo {
+        position: absolute;
+        top: 36%;
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: 85%;
+
+        font-size: x-large;
+        color: black;
+        font-family: Fantaisie;
+        text-align: center;
+    }
+
+    .texto {
+        position: absolute;
+        top: 0%;
+        left: 50%;
+        transform: translateX(-50%);
+
+        background-color: rgba(235, 229, 199, 0.80);
+        border-radius: 5px;
+        box-shadow: 0 4px 10px black;
+        text-align: center;
+
+        color: black;
+
+        padding: 3% 3% 3% 3%;
+
+        width: 85%;
+    }
+
+    .textoPaginaInicial {
+        top: 51% !important;
+    }
+
+    
+}
+
+.anterior {
+    position: absolute;
+    top: 50%;
+    left: 2%;
+    font-size: xx-large;
+
+    color: black;
+}
+
+.siguiente {
+    position: absolute;
+    top: 50%;
+    left: 95%;
+    font-size: xx-large;
+
+    color: black;
+}
+
+.salir-izquierda {
+    animation: salirIzquierda 0.25s ease-in forwards;
+}
+
+.salir-derecha {
+    animation: salirDerecha 0.25s ease-in forwards;
+}
+
+.entrar-izquierda {
+    animation: entrarIzquierda 0.25s ease-out forwards;
+}
+
+.entrar-derecha {
+    animation: entrarDerecha 0.25s ease-out forwards;
+}
+
+@keyframes salirIzquierda {
+    from { translate: 0 0; }
+    to   { translate: -100vw 0; }
+}
+
+@keyframes salirDerecha {
+    from { translate: 0 0; }
+    to   { translate: 100vw 0; }
+}
+
+@keyframes entrarIzquierda {
+    from { translate: -100vw 0; }
+    to   { translate: 0 0; }
+}
+
+@keyframes entrarDerecha {
+    from { translate: 100vw 0; }
+    to   { translate: 0 0; }
+}

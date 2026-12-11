@@ -1,0 +1,24 @@
+<ion-content [fullscreen]="true" [scrollY]="false">
+  <img 
+    class="imagen-fondo"
+    [src]="'assets/fondos/magias/fondo_' + tipo + '.webp'"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; z-index: 0; pointer-events: none;"
+    />
+
+    <div *ngIf="entrada" #cuerpo class="cuerpo no-scrollbar" [ngClass]="animacionPagina">
+      <img *ngIf="paginaActual === 0" class="imagen" [src]="entrada.otrosDatos.imagen">
+      <div *ngIf="paginaActual === 0" class="titulo"><b>{{ entrada.nombre }}</b></div>
+      <div *ngIf="paginaActual === 0" class="subtitulo"><i>{{ entrada.otrosDatos.subtitulo }}</i></div>
+      <div class="texto" [class.textoPaginaInicial]="paginaActual === 0" [innerHTML]="paginas[paginaActual]"></div>
+    </div>
+
+    <div *ngIf="paginaActual > 0" class="anterior" (click)="anteriorPagina()">◀</div>
+    <div *ngIf="paginaActual < paginas.length - 1" class="siguiente" (click)="siguientePagina()">▶</div>
+</ion-content>
+
+<div class="opciones">
+  <app-atras [pagina]="'magia'"></app-atras>
+  <app-musica></app-musica>
+  <app-ayuda [pagina]="tipo"></app-ayuda>
+  <app-salir></app-salir>
+</div>

@@ -46,6 +46,8 @@ export class MusicaService {
   play(nombre: string, loop: boolean = true, volumen: number = this.volumenGlobal) {
     if (this.pistaActual === nombre) return;
 
+    console.log('Cambiando música a: ' + nombre);
+
     this.initPista(nombre, loop, volumen);
     if (this.pistaActual) {
       this.stop(this.pistaActual);

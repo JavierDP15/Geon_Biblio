@@ -1,19 +1,56 @@
-.circle-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 200px;
-}
+.magias {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
 
-.draw-circle {
-//   stroke-dasharray: 314; /* aprox. circunferencia = 2πr (2 * π * 50 ≈ 314) */
-  stroke-dasharray: 376.8; /* aprox. circunferencia = 2πr (2 * π * 50 ≈ 314) */
-  stroke-dashoffset: 314;
-  animation: draw 2s linear forwards;
-}
+    .icono {
+        height: 30%;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        animation: aparecer 2s ease-in-out;
+    }
 
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
-  }
+    .gei {
+        left: 30%;
+        top: 30%;
+    }
+
+    .mentus {
+        left: 50%;
+        top: 20%;
+    }
+
+    .equilibrium {
+        left: 70%;
+        top: 30%;
+    }
+
+    .astral {
+        left: 70%;
+        top: 70%;
+    }
+
+    .lunar {
+        left: 50%;
+        top: 80%;
+    }
+
+    .natural {
+        left: 30%;
+        top: 70%;
+    }
+
+    @keyframes aparecer {
+        0%{
+            pointer-events: none;
+            transform: translate(-50%, -50%) scale(0);
+            opacity: 0;
+        }100%{
+            pointer-events: all;
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+    }
 }
